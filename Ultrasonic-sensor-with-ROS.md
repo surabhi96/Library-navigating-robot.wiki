@@ -10,7 +10,7 @@ The module has 4 pins:
 * Ground  
 * Vcc (5 V) 
 * Trigger   
-* echo
+* echo       
 The Ground and the VCC pins of the module needs to be connected to the Ground and the 5 volts pins on the Arduino Board respectively and the trig and echo pins to any Digital I/O pin on the Arduino Board.    
 In order to generate the ultrasound we need to set the Trig on a High State for 10 µs. That will send out an 8 cycle sonic burst which will travel at the speed sound and it will be received in the Echo pin. The Echo pin will output the time in microseconds the sound wave travelled.   
 # Code to read ultrasonic sensor data using Arduino

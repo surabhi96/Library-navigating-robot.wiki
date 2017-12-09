@@ -22,7 +22,9 @@ For more tutorials,refer:http://wiki.ros.org/rosserial_arduino/Tutorials
 In the above code,arduino function 'pulseIn' is used.For more details,refer:https://www.arduino.cc/en/Reference.PulseIn    
 ## Code   
 With the help of the arduino code from the above mentioned links and the ROS wiki tutorials,a code can be written to publish sensor data on a topic.   
-The attached code publishes float data on topic 'chatter'.  
+The attached code publishes float data on topic 'chatter'. 
+### Steps to follow
+1) Open a new Arduino sketch and copy the following code in it 
 `#include <ros.h>`                 
 `#include <std_msgs/Float64.h>`    
 
@@ -70,7 +72,16 @@ The attached code publishes float data on topic 'chatter'.
 `//Serial.print("Distance: ");`               
 `//Serial.println(distance);`               
 `delay(1000);`                  
-`}`                                     
+`}`           
+
+2) Upload the sketch to your Arduino
+3) Run the code
+3.1) Open terminal and enter `roscore`
+3.2) Open another terminal and enter `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
+Note: Check your serial port. It may not be /dev/ttyUSB0. In my case, it was /dev/ttyACM0. So I replaced /dev/ttyUSB0 with /dev/ttyACM0
+3.3) Open another terminal and enter `rostopic echo chatter`     
+Note: If you get an error namely No such file or directory `#include <ros.h>` , It means you haven't installed rosserial properly. Follow [this](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup) page properly.
+                
 # Range and accuracy    
 As per the data sheet,the range of the sensor is 2 cm to 450 cm with an accuracy of 0.3 cm.
 However when tested,the sensor could measure the distance greater than 5 cm with an accuracy of 0.3 cm.For distance less that 5 cm ,the error increased. 

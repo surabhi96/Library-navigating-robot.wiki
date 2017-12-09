@@ -19,7 +19,7 @@ Refer link:http://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-s
 ## Integrating Arduino and ROS   
 Refer ROS wiki:http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup   
 For more tutorials,refer:http://wiki.ros.org/rosserial_arduino/Tutorials   
-In the abole code,arduino function 'pulseIn' is used.For more details,refer:https://www.arduino.cc/en/Reference.PulseIn    
+In the above code,arduino function 'pulseIn' is used.For more details,refer:https://www.arduino.cc/en/Reference.PulseIn    
 ## Code   
 With the help of the arduino code from the above mentioned links and the ROS wiki tutorials,a code can be written to publish sensor data on a topic.   
 The attached code publishes float data on topic 'chatter'.  

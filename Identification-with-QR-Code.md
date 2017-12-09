@@ -8,6 +8,7 @@ https://sourceforge.net/projects/zbar/
 Extract the contents into the home directory
 
 Execute the following commands
+
 $ git clone https://github.com/rportugal/opencv-zbar.git
 
 $ cd opencv-zbar

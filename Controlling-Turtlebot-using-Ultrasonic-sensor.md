@@ -13,6 +13,5 @@ As our robot works in 2D space,hence we are concerned with linear.x and angular.
 The code can be download from:https://github.com/surabhi96/libbot    
 
 To run the script from terminal,move to the location where the file exists and run command 'python move.py'   
-     
-![NODE GRAPH](https://drive.google.com/file/d/1FD4aw8p3z-ISc0h2mCa1jqUGXQeYPkEA/view?usp=sharing)    
+         
 

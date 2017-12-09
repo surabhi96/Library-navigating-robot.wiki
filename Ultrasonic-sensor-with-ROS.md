@@ -24,7 +24,8 @@ In the above code,arduino function 'pulseIn' is used.For more details,refer:http
 With the help of the arduino code from the above mentioned links and the ROS wiki tutorials,a code can be written to publish sensor data on a topic.   
 The attached code publishes float data on topic 'chatter'. 
 ### Steps to follow
-1) Open a new Arduino sketch and copy the following code in it 
+#####1) Open a new Arduino sketch and copy the following code in it 
+
 `#include <ros.h>`                 
 `#include <std_msgs/Float64.h>`    
 
@@ -74,12 +75,12 @@ The attached code publishes float data on topic 'chatter'.
 `delay(1000);`                  
 `}`           
 
-2) Upload the sketch to your Arduino
-3) Run the code
-3.1) Open terminal and enter `roscore`
-3.2) Open another terminal and enter `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
+#####2) Upload the sketch to your Arduino
+#####3) Run the code
+#######3.1) Open terminal and enter `roscore`
+#######3.2) Open another terminal and enter `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
 Note: Check your serial port. It may not be /dev/ttyUSB0. In my case, it was /dev/ttyACM0. So I replaced /dev/ttyUSB0 with /dev/ttyACM0
-3.3) Open another terminal and enter `rostopic echo chatter`     
+#######3.3) Open another terminal and enter `rostopic echo chatter`     
 Note: If you get an error namely No such file or directory `#include <ros.h>` , It means you haven't installed rosserial properly. Follow [this](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup) page properly.
                 
 # Range and accuracy    

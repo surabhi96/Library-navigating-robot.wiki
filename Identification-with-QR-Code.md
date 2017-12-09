@@ -34,7 +34,7 @@ $ make
 
 $ ./zbar_opencv
 
-This code is able to detect a qr code of size 1.7X1.7 cm accurately 
+This code is able to detect a qr code of size 1.7X1.7 cm almost instantaneously 
 
 Problems in detecting qr code? Refer this: http://www.qrcode.com/en/howto/trouble.html
 ***

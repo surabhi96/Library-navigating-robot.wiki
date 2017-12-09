@@ -76,11 +76,11 @@ The attached code publishes float data on topic 'chatter'.
 `}`           
 
 ##### Upload the sketch to your Arduino
-##### Run the code
-####### Open terminal and enter `roscore`
-####### Open another terminal and enter `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
+##### Run the code:-
+##### Open terminal and enter `roscore`
+##### Open another terminal and enter `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
 Note: Check your serial port. It may not be /dev/ttyUSB0. In my case, it was /dev/ttyACM0. So I replaced /dev/ttyUSB0 with /dev/ttyACM0
-####### Open another terminal and enter `rostopic echo chatter`     
+##### Open another terminal and enter `rostopic echo chatter`     
 Note: If you get an error namely No such file or directory `#include <ros.h>` , It means you haven't installed rosserial properly. Follow [this](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup) page properly.
                 
 # Range and accuracy    

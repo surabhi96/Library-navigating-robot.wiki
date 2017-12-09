@@ -19,9 +19,10 @@ Note:the code is to understand the concepts and test the working.
 ## Proportional controller 
 ### algorithm 
 The reference distance is set.The error is calculated based on the reference and measured distance.The value of kp is set as 0.1 and the angular velocity is calculated as kp*error.
-Download the code from:
+Download the code from:https://github.com/surabhi96/libbot/tree/Turtlebot
 ### Observations
-The error starts accumulating and the robot maloperates.The graph of angular velocity vs time is as seen:  
+The error starts accumulating and the robot maloperates.The graph of angular velocity vs time is as seen from
+ 
     
          
 

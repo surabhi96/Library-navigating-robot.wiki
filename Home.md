@@ -13,4 +13,8 @@ https://github.com/code-iai/iai_kinect2
 https://github.com/OpenKinect/libfreenect2#debianubuntu-1404
 ### A case of robot integration by using ROS, Kobuki, and Kinect v2.
 https://github.com/bus710/sulcata
-
+### Links which might be useful
+#### ROS Navigation Tuning Guide
+http://kaiyuzheng.me/documents/navguide.pdf
+#### ROS Robotics by Example Book(See Chap 3&4)
+https://books.google.co.in/books?id=3_1vDQAAQBAJ&pg=PA139&lpg=PA139&dq=costmap+in+turtlebot&source=bl&ots=6o0jafHNCz&sig=cTk2SrkmGxz217LF7md4uzK1EtA&hl=en&sa=X&ved=0ahUKEwizteiGmfzXAhXMNJoKHXDID4kQ6AEITjAF#v=onepage&q=costmap%20in%20turtlebot&f=false

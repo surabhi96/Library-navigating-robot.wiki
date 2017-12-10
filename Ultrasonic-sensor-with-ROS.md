@@ -4,7 +4,7 @@
 * HC-SR04 Ultrasonic sensor    
 # Basics of Ultrasonic sensor HC-SR04  
 ## Working  
-The module emits ultrasonic waves of frequency 40 KHz,which travel through air.If there is an object or obstacle on its path it will bounce back to the module.Considering the travel time and the speed of the sound you can calculate the distance.
+The module emits ultrasonic waves of frequency 40 KHz, which travel through the air.If there is an object or obstacle in its path it will bounce back to the module. Considering the travel time and the speed of the sound you can calculate the distance.
 ## Pins of HC-SR04
 The module has 4 pins:
 * Ground  
@@ -12,19 +12,19 @@ The module has 4 pins:
 * Trigger   
 * echo       
 The Ground and the VCC pins of the module needs to be connected to the Ground and the 5 volts pins on the Arduino Board respectively and the trig and echo pins to any Digital I/O pin on the Arduino Board.      
-In order to generate the ultrasound we need to set the Trig on a High State for 10 µs. That will send out an 8 cycle sonic burst which will travel at the speed sound and it will be received in the Echo pin. The Echo pin will output the time in microseconds the sound wave travelled.   
+In order to generate the ultrasound, we need to set the Trig on a High State for 10 µs. That will send out an 8 cycle sonic burst which will travel at the speed sound and it will be received in the Echo pin. The Echo pin will output the time in microseconds the sound wave traveled.   
 # Code to read ultrasonic sensor data using Arduino
 Refer link:http://howtomechatronics.com/tutorials/arduino/ultrasonic-sensor-hc-sr04/   
 # Publishing data from ultrasonic sensor HC-SR04 on ROS topic  
 ## Integrating Arduino and ROS   
 Refer ROS wiki:http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup   
 For more tutorials,refer:http://wiki.ros.org/rosserial_arduino/Tutorials   
-In the above code,arduino function 'pulseIn' is used.For more details,refer:https://www.arduino.cc/en/Reference.PulseIn    
+In the above code, Arduino function 'pulseIn' is used.For more details, refer:https://www.arduino.cc/en/Reference.PulseIn    
 ## Code   
-With the help of the arduino code from the above mentioned links and the ROS wiki tutorials,a code can be written to publish sensor data on a topic.   
+With the help of the Arduino code from the above-mentioned links and the ROS wiki tutorials, a code can be written to publish sensor data on a topic.   
 The attached code publishes float data on topic 'chatter'. 
 ### Steps to follow
-##### Open a new Arduino sketch and copy the following code in it 
+##### Open a new Arduino sketch and copy the following code into it 
 
 `#include <ros.h>`                 
 `#include <std_msgs/Float64.h>`    
@@ -72,7 +72,7 @@ The attached code publishes float data on topic 'chatter'.
 `// Prints the distance on the Serial Monitor`                
 `//Serial.print("Distance: ");`               
 `//Serial.println(distance);`               
-`delay(1000);`                  
+`delay(100);`                  
 `}`           
 
 ##### Upload the sketch to your Arduino
@@ -84,8 +84,8 @@ Note: Check your serial port. It may not be /dev/ttyUSB0. In my case, it was /de
 Note: If you get an error namely No such file or directory `#include <ros.h>` , It means you haven't installed rosserial properly. Follow [this](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup) page properly.
                 
 # Range and accuracy    
-As per the data sheet,the range of the sensor is 2 cm to 450 cm with an accuracy of 0.3 cm.
-However when tested,the sensor could measure the distance greater than 5 cm with an accuracy of 0.3 cm.For distance less that 5 cm ,the error increased. 
+As per the data sheet, the range of the sensor is 2 cm to 450 cm with an accuracy of 0.3 cm.
+However, when tested, the sensor could measure the distance greater than 5 cm with an accuracy of 0.3 cm.For distance less than 5 cm, the error increased. 
 
 
 

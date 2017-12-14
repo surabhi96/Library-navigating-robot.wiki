@@ -20,5 +20,7 @@ http://kaiyuzheng.me/documents/navguide.pdf
 https://books.google.co.in/books?id=3_1vDQAAQBAJ&pg=PA139&lpg=PA139&dq=costmap+in+turtlebot&source=bl&ots=6o0jafHNCz&sig=cTk2SrkmGxz217LF7md4uzK1EtA&hl=en&sa=X&ved=0ahUKEwizteiGmfzXAhXMNJoKHXDID4kQ6AEITjAF#v=onepage&q=costmap%20in%20turtlebot&f=false
 #### Comparative study of RFID, barcode and qrcode systems:
 science.eurekajournals.com/index.php/IJARLIS/article/download/12/4/
+#### Custom ROS messages with rosserial_arduino
+http://dougsbots.blogspot.in/2012/06/custom-ros-messages-with.html
 
 

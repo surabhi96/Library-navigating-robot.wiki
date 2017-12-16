@@ -22,5 +22,6 @@ https://books.google.co.in/books?id=3_1vDQAAQBAJ&pg=PA139&lpg=PA139&dq=costmap+i
 science.eurekajournals.com/index.php/IJARLIS/article/download/12/4/
 #### Custom ROS messages with rosserial_arduino
 http://dougsbots.blogspot.in/2012/06/custom-ros-messages-with.html
-
+#### Turtlebot2 user manual
+https://www.generationrobots.com/media/TurtleBot-2-UserManual.pdf
 

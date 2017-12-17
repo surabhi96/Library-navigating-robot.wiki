@@ -24,4 +24,5 @@ science.eurekajournals.com/index.php/IJARLIS/article/download/12/4/
 http://dougsbots.blogspot.in/2012/06/custom-ros-messages-with.html
 #### Turtlebot2 user manual
 https://www.generationrobots.com/media/TurtleBot-2-UserManual.pdf
-
+#### calibrating kinectv1
+https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration

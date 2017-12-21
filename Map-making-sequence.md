@@ -1,4 +1,4 @@
-![map1](https://drive.google.com/drive/u/0/folders/1_1e51L5lIqh54ytyAk5g134bYKe0Kq-1?ths=true)    
+![map1](https://drive.google.com/open?id=1AC7ZZLi-z5WdhOL3awlcd0FiAkqcbxPW)    
 Second column without loop closure.    
 ![map2](https://drive.google.com/drive/u/0/folders/1_1e51L5lIqh54ytyAk5g134bYKe0Kq-1?ths=true)   
 Second column with loop closure.     

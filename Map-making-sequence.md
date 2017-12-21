@@ -14,8 +14,5 @@ First ,second, third column with loop closure.
 First ,second, third and forth column without loop closure.
 ![Final map](https://drive.google.com/file/d/1eT42f3f4hLSuWm-oDLrEaF5RlARTt5fE/view?usp=sharing)      
 final map with loop closures.      
-![f](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiS6srWpJvYAhXCCOwKHVhRBVQQjRwIBw&url=https%3A%2F%2Fwww.wdgarch.com%2Fpractice%2Ffirm-profile%2Four-people&psig=AOvVaw0rW61bvJknhczgX5OAOfkN&ust=1513951954472047)
 
-   [[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
- Contact a human
 

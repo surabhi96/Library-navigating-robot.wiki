@@ -3,4 +3,6 @@ While mapping, when turtlebot arrives at a previously visited location from anot
 ## Conclusion 2 :
 Two scans of the same obstacle give better(thick and visible) boundaries in the map.
 ## Observation 1: 
-The obstacle boundary is registered in a better manner(thick and visible) when the obstacle is towards the left of the Kinect IR Camera as compared to the time when the obstacle is to its right
+The obstacle boundary is registered in a better manner(thick and visible) when the obstacle is towards the left of the Kinect IR Camera as compared to the time when the obstacle is to its right.
+## Observation 2: 
+While traversing close to a rack, (the rack is on the left of turtle), the left and the far away right obstacle boundaries are clearly registered. However, the right ones get all tracey upon approaching them. 

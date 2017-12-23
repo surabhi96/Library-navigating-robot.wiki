@@ -8,5 +8,5 @@ Add the following lines to goforward_and_avoid_obstacle.py.                     
 `quaternion = {'r1' : quat[0], 'r2' : quat[1], 'r3' : quat[2], 'r4' : quat[3]}`                          
 
 NOTE: Do not forget to include       
-`from tf import transformations         `
+`from tf import transformations`          
 `import math`

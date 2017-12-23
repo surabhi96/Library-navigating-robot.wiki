@@ -5,4 +5,8 @@ Add the following lines to goforward_and_avoid_obstacle.py.                     
 `#convert euler to quaternion and save in new variable quat`       
 `quat = transformations.quaternion_from_euler(0, 0, math.radians(turtlebot_orientation_in_degrees))`        
 `position = {'x': -0.54, 'y' : -1.66}`                          
-`quaternion = {'r1' : quat[0], 'r2' : quat[1], 'r3' : quat[2], 'r4' : quat[3]}`  
+`quaternion = {'r1' : quat[0], 'r2' : quat[1], 'r3' : quat[2], 'r4' : quat[3]}`                          
+
+NOTE: Do not forget to include       
+`from tf import transformations         `
+`import math`

@@ -1,6 +1,7 @@
 # Basic idea
 * To learn basics of rosbags,refer:http://wiki.ros.org/rosbag
-* For basics of recording kinect data refer the link:http://wiki.ros.org/openni_launch/Tutorial/BagRecordingPlayback  
+* For basics of recording kinect data refer the link:http://wiki.ros.org/openni_launch/Tutorial   /BagRecordingPlayback       
+* http://wiki.ros.org/slam_gmapping/Tutorials/MappingFromLoggedData 
 # Recording and playing rosbags to create a map on rviz     
 ## Topic to recorded         
 ### Camera:     

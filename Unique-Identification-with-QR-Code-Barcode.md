@@ -44,11 +44,12 @@ $ make
 
 $ ./zbar_opencv
 
+### Note:
+Problems in detecting qr code? Refer this: http://www.qrcode.com/en/howto/trouble.html
+
 ### Observations and Conclusions:
 1. QR Code detection is possible irrespective of orientation, however, barcode detection needs to be approximately perpendicular. 
 2. Shadow on the QRcode/barcode does not hamper detection unless it is very, very dark.
 3. Since the same zbar library detects both QR codes and barcodes, there is no longer a requirement of running parallel nodes.
 4. The optimum size of QR code is a 1.1cm x 1.1cm square(including a white boundary of 1mm on all sides). The range of detection is 2.5 cms to 10.5 cms.
 
-### 
-Problems in detecting qr code? Refer this: http://www.qrcode.com/en/howto/trouble.html

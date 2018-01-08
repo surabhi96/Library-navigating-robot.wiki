@@ -38,7 +38,7 @@ This code is able to detect a qr code of size 1.7X1.7 cm almost instantaneously
 
 Problems in detecting qr code? Refer this: http://www.qrcode.com/en/howto/trouble.html
 ***
-##Observations and Conclusions:
+### Observations and Conclusions:
 1. QR Code detection is possible irrespective of orientation, however, barcode detection needs to be approximately perpendicular. 
 2. Shadow on the QRcode/barcode does not hamper detection unless it is very, very dark.
 3. Since the same zbar library detects both QR codes and barcodes, there is no longer a requirement of running parallel nodes.

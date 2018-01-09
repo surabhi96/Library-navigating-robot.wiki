@@ -9,12 +9,24 @@ And barcode generators as well:
 1. https://barcode.tec-it.com/en/Code128?data=ABC-abc-1234
 2. https://www.barcodesinc.com/generator/index.php
 
-### Availing an existing library:
+### Availing an existing Package:
 Qr code detected with the help of camera has to be scanned and the information decoded.(Camera feed has to be provided to the scanner code.)
 
-It requires the zbar library(for linux) which can be downloaded from:
+It requires the zbar package(for linux) which can be downloaded from:
 https://sourceforge.net/projects/zbar/
+This downloads the zip-folder: zbar-0.10.tar.bz2
 (Extract the contents into the home directory)
+
+### Installing zbar package:
+Use the following commands:
+- sudo apt-get install python-qrtools
+- sudo apt-get install libzbar-dev
+if pip is not installed, install pip from root:
+- sudo su
+# apt install python-pip	(for python 2)
+# apt install python3-pip	(for python 3)
+(install both the above if not sure)
+- sudo pip install zbar
 
 ### Compiling the library and running the code:
 Execute the following commands

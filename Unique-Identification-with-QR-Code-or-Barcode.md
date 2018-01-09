@@ -14,7 +14,9 @@ Qr code detected with the help of camera has to be scanned and the information d
 
 It requires the zbar package(for linux) which can be downloaded from:
 https://sourceforge.net/projects/zbar/
+
 This downloads the zip-folder: zbar-0.10.tar.bz2
+
 (Extract the contents into the home directory)
 
 ### Installing zbar package:

@@ -29,12 +29,9 @@ Use the following commands:
 
 ### Compiling the library and running the code:
 Execute the following commands
-
-$ git clone https://github.com/rportugal/opencv-zbar.git
-
-$ cd opencv-zbar
-
-$ cmake .
+- git clone https://github.com/rportugal/opencv-zbar.git
+- cd opencv-zbar
+- cmake .
 
 The output is something like this:
 -- The C compiler identification is GNU 4.8.4
@@ -51,9 +48,8 @@ The output is something like this:
 -- Generating done
 -- Build files have been written to: /home/radha/opencv_qr
 
-$ make
-
-$ ./zbar_opencv
+- make
+- ./zbar_opencv
 
 ### Note:
 Problems in detecting qr code? Refer this: http://www.qrcode.com/en/howto/trouble.html

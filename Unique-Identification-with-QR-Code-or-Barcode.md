@@ -21,11 +21,12 @@ This downloads the zip-folder: zbar-0.10.tar.bz2
 Use the following commands:
 - sudo apt-get install python-qrtools
 - sudo apt-get install libzbar-dev
-if pip is not installed, install pip from root:
+If pip is not installed, install pip from root:
 - sudo su
-# apt install python-pip	(for python 2)
-# apt install python3-pip	(for python 3)
+- apt install python-pip	(for python 2)
+- apt install python3-pip	(for python 3)
 (install both the above if not sure)
+Finally,
 - sudo pip install zbar
 
 ### Compiling the library and running the code:

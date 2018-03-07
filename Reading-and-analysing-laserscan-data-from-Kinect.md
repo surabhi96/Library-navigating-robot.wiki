@@ -1,0 +1,1 @@
+https://answers.ros.org/question/53960/help-how-to-avoid-obstacles-with-turtlebots-laserscan/

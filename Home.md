@@ -26,3 +26,5 @@ http://dougsbots.blogspot.in/2012/06/custom-ros-messages-with.html
 https://www.generationrobots.com/media/TurtleBot-2-UserManual.pdf
 #### calibrating kinectv1
 https://github.com/code-iai/iai_kinect2/tree/master/kinect2_calibration
+#### PID tuning
+https://2018.robotix.in/tutorial/avr/pid/
